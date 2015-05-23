@@ -1,6 +1,6 @@
 ## Description
 	
-This is a simple program to solve the "Vietnamese third grader" math problem described by VN Express and reported by The Guardian on Wednesday 20 May 2015 09.37 BST.
+This is a simple program to solve the "Vietnamese third grader" math problem described by *VN Express* and reported by *The Guardian* on Wednesday 20 May 2015 09.37 BST.
 More information [here](http://www.theguardian.com/science/alexs-adventures-in-numberland/2015/may/20/can-you-do-the-maths-puzzle-for-vietnamese-eight-year-olds-that-has-stumped-parents-and-teachers).
 
 Basically, the problem requires students to figure out every missing digit in the equation below. The digits may range from 1 to 9, and are represented below by the letters *a, b, c, d, e, f, g, h, i*. The result of the operation is 66.
